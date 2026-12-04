@@ -1,3 +1,11 @@
+body {
+    background-color:rgb(132, 86, 136);
+}
+
+#histortext {
+    font-size: 30px;
+}
+
 #mod {
     margin-left: 5%;
     margin-right: 5%;
@@ -9,7 +17,20 @@
 }
 
 #left {
-    margin: 2rem;
+    margin: 1rem;
+}
+
+#center {
+    margin: 1rem;
+}
+
+#right {
+    margin: 1rem;
+}
+
+#history{
+    text-align:center;
+    color:white;
 }
 
 .logo{
