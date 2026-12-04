@@ -1,0 +1,20 @@
+#mod {
+    margin-left: 5%;
+    margin-right: 5%;
+    font-weight: 100;
+    font-size: 100px;
+    letter-spacing: -0.02em;
+    vertical-align: center;
+    display: flex;
+}
+
+#left {
+    margin: 2rem;
+}
+
+.logo{
+    max-width: 10rem;
+    margin-left: auto;
+    align-self: flex-end;
+    flex:1;
+}
